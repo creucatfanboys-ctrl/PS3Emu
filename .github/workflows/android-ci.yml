@@ -20,7 +20,8 @@ jobs:
         cache: gradle
 
     - name: Grant execute permission for gradlew
-      run: chmod +x gradlew
+      run: cd PS3Emu-Mobile
+    - run: chmod +x gradlew
     - name: Build with Gradle
       run: ./gradlew build
 
